@@ -1,4 +1,4 @@
-// index.js (Backend)
+// index.js 
 
 const express = require("express");
 const { createClient } = require("@supabase/supabase-js");
